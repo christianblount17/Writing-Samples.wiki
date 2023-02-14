@@ -34,4 +34,4 @@ Mental Canvas is a 3D drawing and design tool that allows users to create immers
 * Mental Canvas is a bit more advanced than Canva in certain aspects. 
 
 ## Conclusion
-* Both Canva and Mental Canvas are powerful design tools with unique features and capabilities. While Canva is best suited for creating 2D designs such as graphics, posters, and presentations, Mental Canvas is ideal for creating immersive, interactive 3D scenes. Depending on the design project at hand, one of these tools may be a better fit than the other. 
+ Both Canva and Mental Canvas are powerful design tools with unique features and capabilities. While Canva is best suited for creating 2D designs such as graphics, posters, and presentations, Mental Canvas is ideal for creating immersive, interactive 3D scenes. Depending on the design project at hand, one of these tools may be a better fit than the other. 
