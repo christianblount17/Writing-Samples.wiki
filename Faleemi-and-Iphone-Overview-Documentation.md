@@ -1,4 +1,4 @@
- #  Faleemi and Iphone Overview: (Writing Sample)
+ #  Faleemi and IPhone Overview: (Writing Sample)
 Faleemi is a leading manufacturer of home security cameras that are designed to work seamlessly with iPhones. This technical document explains how to set up and configure Faleemi security cameras with iPhones.
 
 ##  Prerequisites:
